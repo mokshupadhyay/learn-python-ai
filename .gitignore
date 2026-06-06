@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+data/output.txt
+data/config_updated.json
+data/users_export.csv
+data/model.pkl
+10-visualization/output/
+11-standard-library/logs/
